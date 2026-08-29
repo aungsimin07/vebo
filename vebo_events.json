@@ -1,0 +1,1001 @@
+{
+  "leagues": [
+    {
+      "strLeague": "Cúp Colombia",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T05:30:00+06:30",
+          "strHomeTeam": "CLB Once Caldas",
+          "strHomeTeamBadge": "b060f70150fe2b52fba8aa026a930c4e.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "CLB America de Cali",
+          "strAwayTeamBadge": "ed6ae7fa894cb5bdbccfd605d1d6ad04.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/clb-once-caldas-vs-clb-america-de-cali-luc-0600-ngay-20-12-2026-wv78xi1dxjwaokr"
+        }
+      ]
+    },
+    {
+      "strLeague": "Cúp Hoàng hậu Nữ Nhật Bản",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T09:00:00+06:30",
+          "strHomeTeam": "Vegalta Sendai Nữ (Jpn)",
+          "strHomeTeamBadge": "9ec54f1321212a6ea3f3d97cd1776fc6.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Omiya Ardija Ventus",
+          "strAwayTeamBadge": "46453d24ed3673b774bf0d13271bd60a.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/vegalta-sendai-nu-jpn-vs-omiya-ardija-ventus-luc-0930-ngay-20-12-2026-wv78xi1dx14fokr"
+        },
+        {
+          "strTimestamp": "2026-12-20T12:30:00+06:30",
+          "strHomeTeam": "Albirex Niigata Nữ (Jpn)",
+          "strHomeTeamBadge": "5af9cefed1600799b9c3ee2d60e02cb1.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Nojima Stella Nữ (Jpn)",
+          "strAwayTeamBadge": "5568ced004ac6d705da33b97a1379069.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/albirex-niigata-nu-jpn-vs-nojima-stella-nu-jpn-luc-1300-ngay-20-12-2026-9gklzi5y61ehm7x"
+        }
+      ]
+    },
+    {
+      "strLeague": "Cúp Thách thức Vô địch Argentina",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T05:00:00+06:30",
+          "strHomeTeam": "River Plate",
+          "strHomeTeamBadge": "c7aa5e458bdcad0051f6786ff93c48ed.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Belgrano",
+          "strAwayTeamBadge": "f24c6d2696f439d43875fba52100991d.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/river-plate-vs-belgrano-luc-0530-ngay-20-12-2026-g6763ipdlzoco7r"
+        }
+      ]
+    },
+    {
+      "strLeague": "Cúp bóng đá Pháp",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T02:30:00+06:30",
+          "strHomeTeam": "St Pierre Milizac",
+          "strHomeTeamBadge": "22950ed1ccbbee91cffe4791cfa27901.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Paris Saint-Germain",
+          "strAwayTeamBadge": "3b720f181ce9993f9422d276acf7b292.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "1H",
+          "url": "https://cakhia49.xyz/truc-tiep/st-pierre-milizac-vs-paris-saint-germain-luc-0300-ngay-20-12-2026-vrqwni08e6mu4qn"
+        },
+        {
+          "strTimestamp": "2026-12-20T20:15:00+06:30",
+          "strHomeTeam": "Olympique Lyonnais",
+          "strHomeTeamBadge": "92fb3cf79ea2ba919b94b04668e13491.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "CLB Nancy",
+          "strAwayTeamBadge": "bc6a3878c6c35a50764da297004493e1.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/olympique-lyonnais-vs-clb-nancy-luc-2045-ngay-20-12-2026-ndqmli9z0dnurkv"
+        },
+        {
+          "strTimestamp": "2026-12-20T20:15:00+06:30",
+          "strHomeTeam": "Paris FC",
+          "strHomeTeamBadge": "83a982f8219a768e7cd29d1ac765b199.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Sochaux",
+          "strAwayTeamBadge": "a1591aae4ee4d750684ee71c6c78a332.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/paris-fc-vs-sochaux-luc-2045-ngay-20-12-2026-j374oi4dzvmtgqo"
+        },
+        {
+          "strTimestamp": "2026-12-21T02:30:00+06:30",
+          "strHomeTeam": "RC Lens",
+          "strHomeTeamBadge": "b8c5038ebb0e21b09a72008b7cb6219f.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Reipertswiller",
+          "strAwayTeamBadge": "34ae56f3f5bf4297ff53b1c342628f91.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/rc-lens-vs-reipertswiller-luc-0300-ngay-21-12-2026-jr7owiylzndtgq0"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải Bóng đá Ngoại hạng Azerbaijan",
+      "events": [
+        {
+          "strTimestamp": "2026-12-21T17:00:00+06:30",
+          "strHomeTeam": "Mil-Mugan FK",
+          "strHomeTeamBadge": "22fa18548e3651bad37de2fb9fcad603.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Sabah FC",
+          "strAwayTeamBadge": "44cc5a54d7859b9d062a6f56a39819f8.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/mil-mugan-fk-vs-sabah-fc-luc-1730-ngay-21-12-2026-oj7x9ixg0myt47g"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T00:30:00+06:30",
+          "strHomeTeam": "Alverca",
+          "strHomeTeamBadge": "ff35a6067c000b629b84e648d8a2d2de.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Gil Vicente",
+          "strAwayTeamBadge": "6a2005d20c872db3173d2bf995768055.png!w80",
+          "intAwayScore": 1,
+          "strStatus": "1H",
+          "url": "https://cakhia49.xyz/truc-tiep/alverca-vs-gil-vicente-luc-0100-ngay-20-12-2026-o17pjiogpnjay7j"
+        },
+        {
+          "strTimestamp": "2026-12-20T03:00:00+06:30",
+          "strHomeTeam": "Arouca",
+          "strHomeTeamBadge": "04de5924a46acce3fb629534c4e039be.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Casa Pia AC",
+          "strAwayTeamBadge": "0ee6b6e8c21275bb7a79e64c4baf90c1.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "1H",
+          "url": "https://cakhia49.xyz/truc-tiep/arouca-vs-casa-pia-ac-luc-0330-ngay-20-12-2026-jr7owip9dmpigq0"
+        },
+        {
+          "strTimestamp": "2026-12-20T22:00:00+06:30",
+          "strHomeTeam": "CLB Nacional",
+          "strHomeTeamBadge": "783ce34336f24424a273c5c2403a3cb1.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Moreirense",
+          "strAwayTeamBadge": "ee5b1bcc98e7232350988a477974fb26.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/clb-nacional-vs-moreirense-luc-2230-ngay-20-12-2026-wv78xiv96ezhokr"
+        },
+        {
+          "strTimestamp": "2026-12-21T00:30:00+06:30",
+          "strHomeTeam": "Estrela",
+          "strHomeTeamBadge": "606eca9e363f1c1e62542f8b23fdc71a.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Maritimo",
+          "strAwayTeamBadge": "a5caa04e895b6b33ba8e816522795c30.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/estrela-vs-maritimo-luc-0100-ngay-21-12-2026-ndkz6i34o6daxq3"
+        },
+        {
+          "strTimestamp": "2026-12-21T03:00:00+06:30",
+          "strHomeTeam": "Santa Clara",
+          "strHomeTeamBadge": "0c5162e7f8371cb6972ca6413bf228e8.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Vitoria Guimaraes",
+          "strAwayTeamBadge": "ad97b71fe0d8df0e60f7c534fee24132.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/santa-clara-vs-vitoria-guimaraes-luc-0330-ngay-21-12-2026-34kgmio8pw8heko"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải Bóng đá Vô địch Quốc gia Hà Lan",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T02:30:00+06:30",
+          "strHomeTeam": "Utrecht",
+          "strHomeTeamBadge": "181ee8709b75f543a1cf4c943ae3304b.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "SC Heerenveen",
+          "strAwayTeamBadge": "c2cd1a6cdd056ae31e0712d5f4f97c9b.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "1H",
+          "url": "https://cakhia49.xyz/truc-tiep/utrecht-vs-sc-heerenveen-luc-0300-ngay-20-12-2026-527r3i4xmmvh47e"
+        },
+        {
+          "strTimestamp": "2026-12-20T17:45:00+06:30",
+          "strHomeTeam": "CLB NEC Nijmegen",
+          "strHomeTeamBadge": "d22de494a1ff648e90892c249c5aed12.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Den Haag",
+          "strAwayTeamBadge": "3dbce6bb7b1adc861642a7a1fc9b3796.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/clb-nec-nijmegen-vs-den-haag-luc-1815-ngay-20-12-2026-o17pjiom3e5iy7j"
+        },
+        {
+          "strTimestamp": "2026-12-20T20:00:00+06:30",
+          "strHomeTeam": "Feyenoord",
+          "strHomeTeamBadge": "44073f2d2c979a9388f98505ac3b754d.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Twente",
+          "strAwayTeamBadge": "7a2d0c79dd5d8589167c88684ac55aca.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/feyenoord-vs-twente-luc-2030-ngay-20-12-2026-oj7x9ixj8y5f47g"
+        },
+        {
+          "strTimestamp": "2026-12-20T20:00:00+06:30",
+          "strHomeTeam": "Cambuur",
+          "strHomeTeamBadge": "d5cd028beef8bae114183a2635742176.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Groningen",
+          "strAwayTeamBadge": "98a1646fa8a5b6f02b0505cf3857f6d5.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/cambuur-vs-groningen-luc-2030-ngay-20-12-2026-m2q15izxm9lae76"
+        },
+        {
+          "strTimestamp": "2026-12-20T22:15:00+06:30",
+          "strHomeTeam": "Go Ahead Eagles",
+          "strHomeTeamBadge": "acc42732b97d91016e37952666003417.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Câu lạc bộ AFC Ajax",
+          "strAwayTeamBadge": "187929503752357480bce47813a9741f.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/go-ahead-eagles-vs-cau-lac-bo-afc-ajax-luc-2245-ngay-20-12-2026-vmqy9iv9drghgk9"
+        },
+        {
+          "strTimestamp": "2026-12-21T01:30:00+06:30",
+          "strHomeTeam": "PSV Eindhoven",
+          "strHomeTeamBadge": "cad5af4d1ff0e6f3119af3d273d95d31.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "PEC Zwolle",
+          "strAwayTeamBadge": "4e806cd5495e72600ef1123c1c138aa0.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/psv-eindhoven-vs-pec-zwolle-luc-0200-ngay-21-12-2026-jr7owip8nnxigq0"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải Ngoại hạng Scotland",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T18:30:00+06:30",
+          "strHomeTeam": "CLB Aberdeen",
+          "strHomeTeamBadge": "d2619a8b43aa17242b007c6e8590a703.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Celtic",
+          "strAwayTeamBadge": "4952d00987ef86afeda3204d66ac3fd6.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/clb-aberdeen-vs-celtic-luc-1900-ngay-20-12-2026-ndqmliwnm99brkv"
+        },
+        {
+          "strTimestamp": "2026-12-20T21:00:00+06:30",
+          "strHomeTeam": "Rangers",
+          "strHomeTeamBadge": "12f14e0545aae5398f0ee7d9ab3c8f7b.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "CLB Hearts",
+          "strAwayTeamBadge": "eaf06359f42dcf69c7ac660731511239.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/rangers-vs-clb-hearts-luc-2130-ngay-20-12-2026-l6kegi8n0r5uv75"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải Ngoại hạng Thổ Nhĩ Kỳ",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T17:00:00+06:30",
+          "strHomeTeam": "Genclerbirligi",
+          "strHomeTeamBadge": "ec111e88997dce5a5f76c26b8e85d7f3.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "CLB Corum Belediyespor",
+          "strAwayTeamBadge": "0f2a369af39d8b5f8de389cca2a217ad.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/genclerbirligi-vs-clb-corum-belediyespor-luc-1730-ngay-20-12-2026-jr7owip9mgxfgq0"
+        },
+        {
+          "strTimestamp": "2026-12-20T19:30:00+06:30",
+          "strHomeTeam": "CLB Samsunspor",
+          "strHomeTeamBadge": "d4c8121b5f738cfaf222779a43e7495d.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Gaziantep Buyuksehir Belediyesi",
+          "strAwayTeamBadge": "1d590fbc66db477bb5cb14304cd00c84.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/clb-samsunspor-vs-gaziantep-buyuksehir-belediyesi-luc-2000-ngay-20-12-2026-527r3i426dvs47e"
+        },
+        {
+          "strTimestamp": "2026-12-20T22:30:00+06:30",
+          "strHomeTeam": "Besiktas JK",
+          "strHomeTeamBadge": "83ba0474d144e49f060789cfa904e226.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Rizespor",
+          "strAwayTeamBadge": "be9dd7715b88e662d366df132c630f72.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/besiktas-jk-vs-rizespor-luc-2300-ngay-20-12-2026-vmqy9iv3z3gagk9"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải Vô địch Quốc gia Guatemala",
+      "events": [
+        {
+          "strTimestamp": "2026-12-21T06:30:00+06:30",
+          "strHomeTeam": "CLB CSD Municipal",
+          "strHomeTeamBadge": "314911335094cf9787d5791c85fdf676.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Xelaju",
+          "strAwayTeamBadge": "b0ec985cd57cba37048de614c46660e5.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/clb-csd-municipal-vs-xelaju-luc-0700-ngay-21-12-2026-zrkn6i1lv34uwql"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải bóng đá Chuyên nghiệp Myanmar",
+      "events": [
+        {
+          "strTimestamp": "2026-12-21T16:00:00+06:30",
+          "strHomeTeam": "Chinland",
+          "strHomeTeamBadge": "108fd6ee8b2f5e7bf84c2163b2517c2d.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Sơn Vương",
+          "strAwayTeamBadge": "81591ca25d2179a9877ec9c24bbe59e3.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/chinland-vs-son-vuong-luc-1630-ngay-21-12-2026-jek33i8lr35s9ko"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải bóng đá Hạng nhất Ả Rập Xê Út",
+      "events": [
+        {
+          "strTimestamp": "2026-12-21T18:55:00+06:30",
+          "strHomeTeam": "Al-Orubah",
+          "strHomeTeamBadge": "6b326376b7791573f27a88fe9e9942a7.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Al Wehda",
+          "strAwayTeamBadge": "b510505e58cd138df949e152ab1c85f4.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/al-orubah-vs-al-wehda-luc-1925-ngay-21-12-2026-69759igpm4wcgk2"
+        },
+        {
+          "strTimestamp": "2026-12-21T19:05:00+06:30",
+          "strHomeTeam": "Al Ula FC",
+          "strHomeTeamBadge": "549d4646fcb8ca785a05d18da7a1c9b7.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Al Taee",
+          "strAwayTeamBadge": "fdf42dd465f17ab274ec8a74cb4ef4e2.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/al-ula-fc-vs-al-taee-luc-1935-ngay-21-12-2026-8lk2dirz2lgtz73"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải bóng đá Liga 1 Indonesia",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T15:00:00+06:30",
+          "strHomeTeam": "Bhayangkara Solo",
+          "strHomeTeamBadge": "837cf9a178940067578b7343018e003a.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Pusamania Borneo FC",
+          "strAwayTeamBadge": "5a0893c2c8fbdbbf734c07c71c8025b4.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/bhayangkara-solo-vs-pusamania-borneo-fc-luc-1530-ngay-20-12-2026-jek33i8z0e8a9ko"
+        },
+        {
+          "strTimestamp": "2026-12-20T15:00:00+06:30",
+          "strHomeTeam": "Arema Malang",
+          "strHomeTeamBadge": "55cba4a142146e2cdc317d21eb4daf76.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "CLB Persib Bandung",
+          "strAwayTeamBadge": "b2004093bf25a5a8d1768970d6e49d71.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/arema-malang-vs-clb-persib-bandung-luc-1530-ngay-20-12-2026-o07dni5l91nbmkn"
+        },
+        {
+          "strTimestamp": "2026-12-21T15:00:00+06:30",
+          "strHomeTeam": "Adhyaksa FC Banten",
+          "strHomeTeamBadge": "c8fc1bb845b85502f27270af01647337.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "PSM Makassar",
+          "strAwayTeamBadge": "0d74d0d263697b29a9ad3bfc78a6cc46.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/adhyaksa-fc-banten-vs-psm-makassar-luc-1530-ngay-21-12-2026-vrqwni4ype2b4qn"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải bóng đá nữ Úc",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T08:30:00+06:30",
+          "strHomeTeam": "Wellington Phoenix Women",
+          "strHomeTeamBadge": "c548bc71feff7cc3f6da3184d0f8da14.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Brisbane Roar Nữ",
+          "strAwayTeamBadge": "acf9aab5d7335ccbbcff0e253ad35da0.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/wellington-phoenix-women-vs-brisbane-roar-nu-luc-0900-ngay-20-12-2026-8lk2dirj3pmbz73"
+        },
+        {
+          "strTimestamp": "2026-12-20T12:30:00+06:30",
+          "strHomeTeam": "Sydney Nữ",
+          "strHomeTeamBadge": "64f6d95d32cb430272a5a69e1288b5cc.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Central Coast Mariners women",
+          "strAwayTeamBadge": "55233b8d9e0c1a7348ec42d02a2bd219.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/sydney-nu-vs-central-coast-mariners-women-luc-1300-ngay-20-12-2026-63kv9ig16epix7e"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải vô địch Malaysia",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T15:15:00+06:30",
+          "strHomeTeam": "Kuching City FC",
+          "strHomeTeamBadge": "81f5727743f8759ae7a99b8d7f2557e3.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Selangor",
+          "strAwayTeamBadge": "585f46e1975ca0a4cce84365f5290111.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/kuching-city-fc-vs-selangor-luc-1545-ngay-20-12-2026-o17pjiowl5ghy7j"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải vô địch quốc gia Bỉ",
+      "events": [
+        {
+          "strTimestamp": "2026-12-21T00:00:00+06:30",
+          "strHomeTeam": "Union Saint-Gilloise",
+          "strHomeTeamBadge": "b796af8f1a3f43d5d56f4a4255b87260.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Club Brugge",
+          "strAwayTeamBadge": "2e9f652d28ec91e0b66c0b714bff8d78.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/union-saint-gilloise-vs-club-brugge-luc-0030-ngay-21-12-2026-69759ige4m3agk2"
+        },
+        {
+          "strTimestamp": "2026-12-21T00:45:00+06:30",
+          "strHomeTeam": "Westerlo",
+          "strHomeTeamBadge": "d702c6992274d3c1d1dfc4c1b69ae932.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "KAA Gent",
+          "strAwayTeamBadge": "59e9be1ed056bdc0025f6064316485fe.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/westerlo-vs-kaa-gent-luc-0115-ngay-21-12-2026-edq09il1zr6ceqx"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải vô địch quốc gia Honduras",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T06:30:00+06:30",
+          "strHomeTeam": "Olimpia",
+          "strHomeTeamBadge": "4519ae1d1e9015ef859c968090bbd9de.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Marathon",
+          "strAwayTeamBadge": "505365bf79d6e38406333c99613ca975.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/olimpia-vs-marathon-luc-0700-ngay-20-12-2026-l6kegirxwyvbv75"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải vô địch quốc gia Nicaragua",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T07:30:00+06:30",
+          "strHomeTeam": "CLB Managua",
+          "strHomeTeamBadge": "e2ee59096dca5411532787f1c5b4cc8e.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "CLB Real Esteli",
+          "strAwayTeamBadge": "35471db87e4db1631fafc7aa8021dbba.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/clb-managua-vs-clb-real-esteli-luc-0800-ngay-20-12-2026-ndqmli9z349srkv"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải vô địch quốc gia Oman",
+      "events": [
+        {
+          "strTimestamp": "2026-12-21T19:15:00+06:30",
+          "strHomeTeam": "uống",
+          "strHomeTeamBadge": "4a6ec4e5d93a906aa8bf1300994652ac.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Al Nahda",
+          "strAwayTeamBadge": "39af905c31d621f47d12b2fad242cdbd.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/uong-vs-al-nahda-luc-1945-ngay-21-12-2026-oj7x9imw8xlf47g"
+        },
+        {
+          "strTimestamp": "2026-12-21T19:20:00+06:30",
+          "strHomeTeam": "Sohar",
+          "strHomeTeamBadge": "bde92a7f6909b2479fdc9a498571bc07.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Al Nasr",
+          "strAwayTeamBadge": "71edf287cdc7330698b3ae6b7cb4e8a9.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/sohar-vs-al-nasr-luc-1950-ngay-21-12-2026-vmqy9iy0dv3hgk9"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải vô địch quốc gia Việt Nam",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T17:30:00+06:30",
+          "strHomeTeam": "Đồng Nai",
+          "strHomeTeamBadge": "a9741c7972e214b1c312092c8b51acd8.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Sông Lam Nghệ An",
+          "strAwayTeamBadge": "7f95b001711ce3978d498602e1d2c9fd.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/dong-nai-vs-song-lam-nghe-an-luc-1800-ngay-20-12-2026-jek33i8l1r1c9ko"
+        },
+        {
+          "strTimestamp": "2026-12-21T17:30:00+06:30",
+          "strHomeTeam": "SHB Đà Nẵng",
+          "strHomeTeamBadge": "46a4867487152e47c4dc61984d0c58aa.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Cong An Ha Noi FC",
+          "strAwayTeamBadge": "f3dde7370cf875e4e657b4331b1b4a31.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/shb-da-nang-vs-cong-an-ha-noi-fc-luc-1800-ngay-21-12-2026-vrqwni4wz59b4qn"
+        },
+        {
+          "strTimestamp": "2026-12-21T17:30:00+06:30",
+          "strHomeTeam": "CLB XM Hai Phong",
+          "strHomeTeamBadge": "fed18f35e0d187fb4c812f24a97c3e6a.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Thành phố Hồ Chí Minh",
+          "strAwayTeamBadge": "99dd3ac7267c0e3870d9ad785e6f9661.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/clb-xm-hai-phong-vs-thanh-pho-ho-chi-minh-luc-1800-ngay-21-12-2026-ndqmliw1gn2urkv"
+        },
+        {
+          "strTimestamp": "2026-12-21T17:30:00+06:30",
+          "strHomeTeam": "Bac Ninh",
+          "strHomeTeamBadge": "40b7d679de613aedfb80bcaba85fa7e0.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Đông Á Thanh Hóa",
+          "strAwayTeamBadge": "c6c3cf855ef4fd3a0385d34606a858ab.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/bac-ninh-vs-dong-a-thanh-hoa-luc-1800-ngay-21-12-2026-o07dni5jgpvfmkn"
+        },
+        {
+          "strTimestamp": "2026-12-21T18:45:00+06:30",
+          "strHomeTeam": "Hà Nội",
+          "strHomeTeamBadge": "7146224d9ef4e5d2eb712b4e71bdfaa4.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Nam Định",
+          "strAwayTeamBadge": "bc5db4dd418cb566a4475649876b55bb.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/ha-noi-vs-nam-dinh-luc-1915-ngay-21-12-2026-j374oi0pwy0sgqo"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải vô địch quốc gia Úc",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T14:30:00+06:30",
+          "strHomeTeam": "CLB Adelaide United",
+          "strHomeTeamBadge": "e5f515e5720cd281a1a53ce2950992b1.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Newcastle Jets",
+          "strAwayTeamBadge": "cb7c21cdf0ae82e8a97065118f89f816.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/clb-adelaide-united-vs-newcastle-jets-luc-1500-ngay-20-12-2026-527r3i4den5u47e"
+        },
+        {
+          "strTimestamp": "2026-12-21T14:30:00+06:30",
+          "strHomeTeam": "CLB Macarthur",
+          "strHomeTeamBadge": "d7c8728e57f2aec43b46422d3d37ab9e.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "CLB Central Coast",
+          "strAwayTeamBadge": "22bb94f0215d3b8e0aea534b80d60aba.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/clb-macarthur-vs-clb-central-coast-luc-1500-ngay-21-12-2026-edq09ilrmnzaeqx"
+        }
+      ]
+    },
+    {
+      "strLeague": "Giải vô địch trẻ 1 Ý",
+      "events": [
+        {
+          "strTimestamp": "2026-12-21T16:30:00+06:30",
+          "strHomeTeam": "Thanh niên Lazio",
+          "strHomeTeamBadge": "325ada043edc25d44d3e82c6b20088dd.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Verona U20",
+          "strAwayTeamBadge": "88547bf8838189ebb71e74178268b45e.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/thanh-nien-lazio-vs-verona-u20-luc-1700-ngay-21-12-2026-l6kegi85432hv75"
+        },
+        {
+          "strTimestamp": "2026-12-21T18:30:00+06:30",
+          "strHomeTeam": "Sassuolo U19",
+          "strHomeTeamBadge": "3c60ee1a574cac7677530659e963ef47.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "AS Roma U19",
+          "strAwayTeamBadge": "261520ec471d97c80855e6fb3eb03aea.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/sassuolo-u19-vs-as-roma-u19-luc-1900-ngay-21-12-2026-m2q15iz364jie76"
+        }
+      ]
+    },
+    {
+      "strLeague": "Siêu cúp Saudi Arabia",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T22:30:00+06:30",
+          "strHomeTeam": "Al-Nassr",
+          "strHomeTeamBadge": "0d9975f7e846a1ecb099f4cd62d1b8f7.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Al Kholood",
+          "strAwayTeamBadge": "068aa9b10aa4d47ab3a8fdbe8b716518.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/al-nassr-vs-al-kholood-luc-2300-ngay-20-12-2026-wv78xi1p2pvaokr"
+        }
+      ]
+    },
+    {
+      "strLeague": "Siêu giải đấu Hy Lạp 2",
+      "events": [
+        {
+          "strTimestamp": "2026-12-21T19:30:00+06:30",
+          "strHomeTeam": "Pyrgos AFC",
+          "strHomeTeamBadge": "222f9cfd1e6d175458d8a36a3d1f887b.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Panthrakikos",
+          "strAwayTeamBadge": "de9ffdc17d1944dea59d58fe44c3e544.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/pyrgos-afc-vs-panthrakikos-luc-2000-ngay-21-12-2026-o07dni5j293hmkn"
+        },
+        {
+          "strTimestamp": "2026-12-21T19:30:00+06:30",
+          "strHomeTeam": "Asteras Tripolis B",
+          "strHomeTeamBadge": "1a64a2af3064ffeb9fe788588d7c2f5f.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Panionios",
+          "strAwayTeamBadge": "be7ce791aab898f16c79bce9f0b9ff89.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/asteras-tripolis-b-vs-panionios-luc-2000-ngay-21-12-2026-wv78xivoj9paokr"
+        }
+      ]
+    },
+    {
+      "strLeague": "ကာတာ - QSL Cup",
+      "events": [
+        {
+          "strTimestamp": "2026-12-21T19:30:00+06:30",
+          "strHomeTeam": "Umm-Salal",
+          "strHomeTeamBadge": "6e3e684c59aa7d549e002b289f5345dd.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Al Shamal",
+          "strAwayTeamBadge": "af47207f36a49c89502312138e54f6a7.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/umm-salal-vs-al-shamal-luc-2000-ngay-21-12-2026-527r3i30m3vi47e"
+        }
+      ]
+    },
+    {
+      "strLeague": "ဂျာမနီ - Bundesliga",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T21:00:00+06:30",
+          "strHomeTeam": "SC Freiburg",
+          "strHomeTeamBadge": "6508946c9a5fe22a8784b905b25e8c79.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "VfB Stuttgart",
+          "strAwayTeamBadge": "bfdd500484330d63a723cbc396df762c.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/sc-freiburg-vs-vfb-stuttgart-luc-2130-ngay-20-12-2026-vrqwni4jr06b4qn"
+        },
+        {
+          "strTimestamp": "2026-12-20T23:00:00+06:30",
+          "strHomeTeam": "1. FC Union Berlin",
+          "strHomeTeamBadge": "45ab4c846b0d4df5b002c571b16112dc.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "TSG 1899 Hoffenheim",
+          "strAwayTeamBadge": "72ab7862a610b350aef7650ec0e06e06.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/1-fc-union-berlin-vs-tsg-1899-hoffenheim-luc-2330-ngay-20-12-2026-xvkjoi8pg20u879"
+        },
+        {
+          "strTimestamp": "2026-12-21T01:00:00+06:30",
+          "strHomeTeam": "FC Schalke 04",
+          "strHomeTeamBadge": "4533ab7ef9ad5e53c981f7ea7bea7033.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Borussia Mönchengladbach",
+          "strAwayTeamBadge": "89cdadf6cf1eb6f8d2507de1e01f806c.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/fc-schalke-04-vs-borussia-mnchengladbach-luc-0130-ngay-21-12-2026-zrkn6i4w211awql"
+        }
+      ]
+    },
+    {
+      "strLeague": "ဂျာမနီ - Bundesliga 2",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T02:00:00+06:30",
+          "strHomeTeam": "VfL Bochum",
+          "strHomeTeamBadge": "51e1cbc15a7ae90e176b1c1dfb096928.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "CLB Magdeburg",
+          "strAwayTeamBadge": "e4dba0e2b72f3f545ece098b91b811a1.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "1H",
+          "url": "https://cakhia49.xyz/truc-tiep/vfl-bochum-vs-clb-magdeburg-luc-0230-ngay-20-12-2026-wv78xivr5nrsokr"
+        },
+        {
+          "strTimestamp": "2026-12-20T19:00:00+06:30",
+          "strHomeTeam": "Hannover 96",
+          "strHomeTeamBadge": "1800be60204966114d63970b5d0873da.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "CLB Kaiserslautern",
+          "strAwayTeamBadge": "6544eff3f60d98faf65649c8bf1c81eb.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/hannover-96-vs-clb-kaiserslautern-luc-1930-ngay-20-12-2026-jr7owip4vn9igq0"
+        },
+        {
+          "strTimestamp": "2026-12-20T19:00:00+06:30",
+          "strHomeTeam": "Darmstadt",
+          "strHomeTeamBadge": "da5997a60373a56628e684ae3c16f2c8.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Greuther Furth",
+          "strAwayTeamBadge": "fb6a5a8355f76699d49ce7b6446885ef.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/darmstadt-vs-greuther-furth-luc-1930-ngay-20-12-2026-ndkz6i301rvuxq3"
+        },
+        {
+          "strTimestamp": "2026-12-20T19:00:00+06:30",
+          "strHomeTeam": "Heidenheimer",
+          "strHomeTeamBadge": "65ee743f20fa7db286fdeda4d33c6980.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Braunschweig",
+          "strAwayTeamBadge": "0a38b45c20a019398526a4944553f8e6.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/heidenheimer-vs-braunschweig-luc-1930-ngay-20-12-2026-34kgmio6dmlfeko"
+        }
+      ]
+    },
+    {
+      "strLeague": "စပိန် - LaLiga",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T02:30:00+06:30",
+          "strHomeTeam": "FC Barcelona",
+          "strHomeTeamBadge": "f378eb1ea04e53999b89051aa3244de6.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Real Sociedad",
+          "strAwayTeamBadge": "579db6e95905545973035e6eab8df2cd.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "1H",
+          "url": "https://cakhia49.xyz/truc-tiep/fc-barcelona-vs-real-sociedad-luc-0300-ngay-20-12-2026-9gklzi1dv41tm7x"
+        },
+        {
+          "strTimestamp": "2026-12-20T19:30:00+06:30",
+          "strHomeTeam": "Rayo Vallecano",
+          "strHomeTeamBadge": "5005d8feab109ce64e40beb98073cc1f.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Malaga",
+          "strAwayTeamBadge": "9c7c68ee0cad47be69a9d57e43261484.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/rayo-vallecano-vs-malaga-luc-2000-ngay-20-12-2026-wv78xivrn8gaokr"
+        },
+        {
+          "strTimestamp": "2026-12-20T21:45:00+06:30",
+          "strHomeTeam": "Celta Vigo",
+          "strHomeTeamBadge": "fd954d083ee85a6f1a3f2471dc756242.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Atlético Madrid",
+          "strAwayTeamBadge": "390977b0421bce136c562057ea171ecf.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/celta-vigo-vs-atletico-madrid-luc-2215-ngay-20-12-2026-o17pjiodejyby7j"
+        },
+        {
+          "strTimestamp": "2026-12-21T00:00:00+06:30",
+          "strHomeTeam": "Alaves",
+          "strHomeTeamBadge": "fffbebaa7a0c3c2db7e8d637a3de1811.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Elche",
+          "strAwayTeamBadge": "e5ecd0553885f1a3af731758dddce2ec.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/alaves-vs-elche-luc-0030-ngay-21-12-2026-oj7x9ixlynds47g"
+        },
+        {
+          "strTimestamp": "2026-12-21T00:00:00+06:30",
+          "strHomeTeam": "Getafe CF",
+          "strHomeTeamBadge": "36bf5bf0c8fdf08c1270124808f060e1.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "CLB Levante",
+          "strAwayTeamBadge": "13e2038bd23a38ce32a3eb259c8bf7d8.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/getafe-cf-vs-clb-levante-luc-0030-ngay-21-12-2026-ndkz6i30rl2bxq3"
+        },
+        {
+          "strTimestamp": "2026-12-21T02:30:00+06:30",
+          "strHomeTeam": "Dep. La Coruna",
+          "strHomeTeamBadge": "e28443c9a1a5b87394ed79c3690ebbd7.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Real Madrid CF",
+          "strAwayTeamBadge": "7dacaa934fe4be00f23c1e209b5ef947.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/dep-la-coruna-vs-real-madrid-cf-luc-0300-ngay-21-12-2026-jr7owip42rrcgq0"
+        }
+      ]
+    },
+    {
+      "strLeague": "အင်္ဂလန် - Premier League",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T20:30:00+06:30",
+          "strHomeTeam": "Brighton & Hove Albion FC",
+          "strHomeTeamBadge": "9b43a690d5a09f1e319f036821e8e1d3.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "CLB Ipswich Town",
+          "strAwayTeamBadge": "cec3eaaa5271c1f2f036469593ecbcd8.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/brighton-hove-albion-fc-vs-clb-ipswich-town-luc-2100-ngay-20-12-2026-ndqmliwnvjmfrkv"
+        },
+        {
+          "strTimestamp": "2026-12-20T20:30:00+06:30",
+          "strHomeTeam": "Sunderland",
+          "strHomeTeamBadge": "957bdc50c307e2a9b526b34b3792da1a.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Crystal Palace",
+          "strAwayTeamBadge": "42396d18444156e640c37476c2b41b93.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/sunderland-vs-crystal-palace-luc-2100-ngay-20-12-2026-ndkz6i3y06xixq3"
+        },
+        {
+          "strTimestamp": "2026-12-20T20:30:00+06:30",
+          "strHomeTeam": "Nottingham Forest",
+          "strHomeTeamBadge": "62572999d107f777efa4aeb907443527.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Everton",
+          "strAwayTeamBadge": "9592d1e0be6375b9e6c5ef169b7aa864.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/nottingham-forest-vs-everton-luc-2100-ngay-20-12-2026-l6kegi8n54zfv75"
+        },
+        {
+          "strTimestamp": "2026-12-20T23:00:00+06:30",
+          "strHomeTeam": "Arsenal",
+          "strHomeTeamBadge": "d6f5debc456da1119256ab66462ab510.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Manchester United",
+          "strAwayTeamBadge": "d39ce586fd7278342dde33b3090b3f75.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/arsenal-vs-manchester-united-luc-2330-ngay-20-12-2026-vmqy9iv95mjhgk9"
+        }
+      ]
+    },
+    {
+      "strLeague": "အီတလီ - Serie A",
+      "events": [
+        {
+          "strTimestamp": "2026-12-20T02:15:00+06:30",
+          "strHomeTeam": "A.S. Roma",
+          "strHomeTeamBadge": "7a192686d30c1ad031d2fb605eaf2f2a.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Juventus F.C.",
+          "strAwayTeamBadge": "dc0e43b95c6676c54415bac168472aa4.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "1H",
+          "url": "https://cakhia49.xyz/truc-tiep/as-roma-vs-juventus-fc-luc-0245-ngay-20-12-2026-69759igeyw3tgk2"
+        },
+        {
+          "strTimestamp": "2026-12-20T18:00:00+06:30",
+          "strHomeTeam": "ACF Fiorentina",
+          "strHomeTeamBadge": "858d87ded0cce014bae0c9681af48524.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Bologna F.C. 1909",
+          "strAwayTeamBadge": "c31f023a2cc8adbcc3e24344d81b9609.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/acf-fiorentina-vs-bologna-fc-1909-luc-1830-ngay-20-12-2026-l6kegi8nzoguv75"
+        },
+        {
+          "strTimestamp": "2026-12-20T20:30:00+06:30",
+          "strHomeTeam": "Torino F.C.",
+          "strHomeTeamBadge": "f0856c1b16c32245a8d2c702ffe89ac5.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "CLB Cagliari",
+          "strAwayTeamBadge": "dba65c184e03c860ed919ce192b86c5e.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/torino-fc-vs-clb-cagliari-luc-2100-ngay-20-12-2026-m2q15izx2o1he76"
+        },
+        {
+          "strTimestamp": "2026-12-20T20:30:00+06:30",
+          "strHomeTeam": "CLB Venezia",
+          "strHomeTeamBadge": "3e724dc0e6fffd01a630b65af348fab6.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "A.C. Monza",
+          "strAwayTeamBadge": "18ccab720cfda6be0c39fef579c13c5a.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/clb-venezia-vs-ac-monza-luc-2100-ngay-20-12-2026-oj7x9ixjr40f47g"
+        },
+        {
+          "strTimestamp": "2026-12-20T23:30:00+06:30",
+          "strHomeTeam": "CLB Genoa",
+          "strHomeTeamBadge": "51474fb68c7da46b9c20ebddccec7766.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "Udinese Calcio",
+          "strAwayTeamBadge": "c7140efe06d93642fcc9805077c49aa5.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/clb-genoa-vs-udinese-calcio-luc-0000-ngay-21-12-2026-jek33i8r62lb9ko"
+        },
+        {
+          "strTimestamp": "2026-12-21T02:15:00+06:30",
+          "strHomeTeam": "Atalanta B.C.",
+          "strHomeTeamBadge": "45c9647899b8bf2fb6f988c6c33b964c.png!w80",
+          "intHomeScore": 0,
+          "strAwayTeam": "S.S.C. Napoli",
+          "strAwayTeamBadge": "37ed13d27edccd30e053167962c02b3a.png!w80",
+          "intAwayScore": 0,
+          "strStatus": "NS",
+          "url": "https://cakhia49.xyz/truc-tiep/atalanta-bc-vs-ssc-napoli-luc-0245-ngay-21-12-2026-527r3i4xeo5h47e"
+        }
+      ]
+    }
+  ]
+}
